@@ -29,7 +29,7 @@ Curated directory of Rust-based libraries and crates for AI model training, infe
 - [Text Processing (17)](#text-processing)
 - [Vector Search (12)](#vector-search)
 - [Visualization (1)](#visualization)
-- [Agentic SDK (2)](#agentic-sdk)
+- [Agentic SDK (3)](#agentic-sdk)
 - [AI Assistants (33)](#ai-assistants)
 - [AI Tools (25)](#ai-tools)
 - [Analysis (1)](#analysis)
@@ -891,6 +891,7 @@ Curated directory of Rust-based libraries and crates for AI model training, infe
 
 ## Agentic SDK
 
+- [Ailoy](https://github.com/brekkylab/ailoy) - Open-source agent SDK for Python, Node.js and Rust that gives every agent its own Linux microVM as a sandbox, so it can install software, run code and keep files without touching the host. ([Read more](/details/ailoy.md)) `Rust` `Sdk` `Microvm Sandbox`
 - [Strands Agents SDK](https://github.com/strands-agents/sdk-python) - A model-driven approach to building AI agents in just a few lines of code. Provides a streamlined SDK for creating, configuring, and deploying AI agents with minimal boilerplate. ([Read more](/details/strands-agents-sdk.md)) `Python` `Sdk` `Minimal Boilerplate`
 - [VoltAgent](https://github.com/voltagent-ai/voltagent) - Open-source TypeScript framework for building AI agents with built-in LLM observability, production-ready tooling, and comprehensive agent lifecycle management. ([Read more](/details/voltagent.md)) `Typescript` `Observability` `Open Source`
 
